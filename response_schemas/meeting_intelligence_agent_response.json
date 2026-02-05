@@ -1,0 +1,54 @@
+{
+  "agent_name": "Meeting Intelligence Agent",
+  "agent_id": "698512c912cb696a0603caac",
+  "agent_purpose": "meeting_intelligence",
+  "description": "Analyzes calendar events and prepares contextual meeting agendas with relevant tasks",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "meeting_title": "string",
+      "meeting_type": "string",
+      "start_time": "string",
+      "agenda_items": [
+        "string"
+      ],
+      "relevant_tasks": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "meeting_title": "Weekly Team Standup",
+      "meeting_type": "standup",
+      "start_time": "2023-10-15T09:00:00Z",
+      "agenda_items": [
+        "Review outstanding tasks from Asana",
+        "Discuss any blockers or issues",
+        "Set goals for the upcoming week",
+        "Review any action items from the previous meeting"
+      ],
+      "relevant_tasks": [
+        "Task A: In progress",
+        "Task B: Blocked",
+        "Task C: Completed"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Meeting Intelligence Agent",
+      "timestamp": "2023-10-12T14:23:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-05T22:02:30.050098",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "Please provide me access to your Google Calendar so that I can retrieve the list of scheduled meetings for this week and prepare the necessary agendas for each one. Without access to your calendar, I'm unable to proceed."
+  },
+  "test_passed": false
+}

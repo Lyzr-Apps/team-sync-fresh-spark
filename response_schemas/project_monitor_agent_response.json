@@ -1,0 +1,65 @@
+{
+  "agent_name": "Project Monitor Agent",
+  "agent_id": "698512e3cf3bc9dccd672605",
+  "agent_purpose": "project_monitoring",
+  "description": "Monitors project deadlines, blockers, and health indicators from Asana",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "urgent_tasks": [
+        "string"
+      ],
+      "approaching_deadlines": [
+        "string"
+      ],
+      "blockers": [
+        {
+          "task_name": "string",
+          "blocker_reason": "string"
+        }
+      ],
+      "project_health_score": "string",
+      "completion_velocity": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "urgent_tasks": [
+        "Task 1: Finalize project report - Overdue",
+        "Task 2: Client feedback meeting - Due today"
+      ],
+      "approaching_deadlines": [
+        "Task 3: Submit budget proposal - Due in 3 days",
+        "Task 4: Design review - Due in 5 days"
+      ],
+      "blockers": [
+        {
+          "task_name": "Task 5: Develop landing page",
+          "blocker_reason": "Waiting for design assets"
+        },
+        {
+          "task_name": "Task 6: API Integration",
+          "blocker_reason": "Dependency on third-party API release"
+        }
+      ],
+      "project_health_score": "at-risk",
+      "completion_velocity": "85% of tasks completed on-time in the last month"
+    },
+    "metadata": {
+      "agent_name": "Project Monitor Agent",
+      "timestamp": "2023-11-05T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-05T22:02:39.659984",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "To proceed with checking the status of urgent tasks, approaching deadlines, and any blockers in your active projects, please provide access to the Asana project data or let me know how I can assist in obtaining the information."
+  },
+  "test_passed": false
+}

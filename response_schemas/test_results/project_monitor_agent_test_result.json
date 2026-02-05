@@ -1,0 +1,15 @@
+{
+  "agent_name": "Project Monitor Agent",
+  "agent_id": "698512e3cf3bc9dccd672605",
+  "test_message": "What are the urgent tasks, approaching deadlines, and any blockers in our active projects?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-05T22:02:39.659479",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "To proceed with checking the status of urgent tasks, approaching deadlines, and any blockers in your active projects, please provide access to the Asana project data or let me know how I can assist in obtaining the information."
+  },
+  "raw_response": "To proceed with checking the status of urgent tasks, approaching deadlines, and any blockers in your active projects, please provide access to the Asana project data or let me know how I can assist in obtaining the information."
+}

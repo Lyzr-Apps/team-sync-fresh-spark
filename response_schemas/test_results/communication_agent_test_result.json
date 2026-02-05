@@ -1,0 +1,23 @@
+{
+  "agent_name": "Communication Agent",
+  "agent_id": "698512fbd224cd4e4ce172a6",
+  "test_message": "Draft a daily digest message for Slack summarizing today's meetings and project alerts",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-05T22:02:52.790076",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message_platform": "slack",
+      "message_body": "*Good morning team! Here's the daily digest for today:*\n\n:calendar: *Today's Meetings:*\n- **Project Kickoff Meeting**\n  - *Time:* 10:00 AM\n  - *Location:* Zoom\n  - *Details:* Kickoff for the new client project. Be prepared with initial ideas and introductions.\n- **Weekly Team Sync**\n  - *Time:* 2:00 PM\n  - *Location:* Conference Room B\n  - *Details:* Updates on current projects and any business alignment discussions.\n\n:mega: *Project Alerts:*\n- **Website Redesign Project**\n  - *Status Update Due:* End of day\n  - *Action Required:* Ensure your sections are updated in the shared document.\n- **Mobile App Launch**\n  - *Testing Phase:* Begins today\n  - *Action Required:* Developers to review test cases by noon.\n\n:star2: Let's have a productive day! Feel free to reach out if you have any questions or need assistance.",
+      "suggested_channel": "general",
+      "urgency_level": "medium"
+    },
+    "metadata": {
+      "agent_name": "Communication Agent",
+      "timestamp": "2023-11-29T14:13:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message_platform\": \"slack\",\n    \"message_body\": \"*Good morning team! Here's the daily digest for today:*\\n\\n:calendar: *Today's Meetings:*\\n- **Project Kickoff Meeting**\\n  - *Time:* 10:00 AM\\n  - *Location:* Zoom\\n  - *Details:* Kickoff for the new client project. Be prepared with initial ideas and introductions.\\n- **Weekly Team Sync**\\n  - *Time:* 2:00 PM\\n  - *Location:* Conference Room B\\n  - *Details:* Updates on current projects and any business alignment discussions.\\n\\n:mega: *Project Alerts:*\\n- **Website Redesign Project**\\n  - *Status Update Due:* End of day\\n  - *Action Required:* Ensure your sections are updated in the shared document.\\n- **Mobile App Launch**\\n  - *Testing Phase:* Begins today\\n  - *Action Required:* Developers to review test cases by noon.\\n\\n:star2: Let's have a productive day! Feel free to reach out if you have any questions or need assistance.\",\n    \"suggested_channel\": \"general\",\n    \"urgency_level\": \"medium\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Communication Agent\",\n    \"timestamp\": \"2023-11-29T14:13:00Z\"\n  }\n}"
+}

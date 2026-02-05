@@ -1,0 +1,40 @@
+{
+  "workflow_name": "Team Management Assistant",
+  "created_at": "2026-02-05T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "69851313d224cd4e4ce172a7",
+      "name": "Team Coordination Manager",
+      "type": "manager",
+      "node_id": "manager_agent",
+      "managed_agents": [
+        "698512c912cb696a0603caac",
+        "698512e3cf3bc9dccd672605",
+        "698512fbd224cd4e4ce172a6"
+      ]
+    },
+    {
+      "agent_id": "698512c912cb696a0603caac",
+      "name": "Meeting Intelligence Agent",
+      "type": "sub-agent",
+      "node_id": "meeting_agent",
+      "managed_by": "69851313d224cd4e4ce172a7"
+    },
+    {
+      "agent_id": "698512e3cf3bc9dccd672605",
+      "name": "Project Monitor Agent",
+      "type": "sub-agent",
+      "node_id": "project_agent",
+      "managed_by": "69851313d224cd4e4ce172a7"
+    },
+    {
+      "agent_id": "698512fbd224cd4e4ce172a6",
+      "name": "Communication Agent",
+      "type": "sub-agent",
+      "node_id": "communication_agent",
+      "managed_by": "69851313d224cd4e4ce172a7"
+    }
+  ],
+  "total_agents": 4,
+  "status": "active"
+}

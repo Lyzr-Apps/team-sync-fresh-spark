@@ -1,0 +1,15 @@
+{
+  "agent_name": "Meeting Intelligence Agent",
+  "agent_id": "698512c912cb696a0603caac",
+  "test_message": "What meetings are scheduled for this week and what agendas should I prepare?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-05T22:02:30.049293",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Please provide me access to your Google Calendar so that I can retrieve the list of scheduled meetings for this week and prepare the necessary agendas for each one. Without access to your calendar, I'm unable to proceed."
+  },
+  "raw_response": "Please provide me access to your Google Calendar so that I can retrieve the list of scheduled meetings for this week and prepare the necessary agendas for each one. Without access to your calendar, I'm unable to proceed."
+}

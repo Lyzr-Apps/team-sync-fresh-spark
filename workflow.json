@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Team Coordination Manager",
+      "nodeCategory": "agent",
+      "agentId": "69851313d224cd4e4ce172a7"
+    },
+    {
+      "id": "meeting_agent",
+      "type": "Agent",
+      "label": "Meeting Intelligence Agent",
+      "nodeCategory": "agent",
+      "agentId": "698512c912cb696a0603caac"
+    },
+    {
+      "id": "project_agent",
+      "type": "Agent",
+      "label": "Project Monitor Agent",
+      "nodeCategory": "agent",
+      "agentId": "698512e3cf3bc9dccd672605"
+    },
+    {
+      "id": "communication_agent",
+      "type": "Agent",
+      "label": "Communication Agent",
+      "nodeCategory": "agent",
+      "agentId": "698512fbd224cd4e4ce172a6"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Aggregated Digest",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "meeting_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "project_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "communication_agent"
+    },
+    {
+      "source": "meeting_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "project_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "communication_agent",
+      "target": "output_node"
+    }
+  ]
+}
